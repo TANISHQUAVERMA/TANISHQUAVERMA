@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hello! I am Tanishqua Verma 👩‍💻
 
-<!--
-**TANISHQUAVERMA/TANISHQUAVERMA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an aspiring Machine Learning engineer and Back-end Developer based in Indore, MP
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🎓 MCA @ SGSITS Indore (2026)
+* 🤖 ML, AI and back-end development enthusiast
+* 🌱 Learning ML and System Design
+* 💡 Building real-world projects using AI
+
+## 🔧 Technologies used
+
+* Python
+* Django REST Framework
+* Flask
+* React
+* TensorFlow
+* MySQL
+* Git & Github
+
+## 💼 My experience
+
+### AI Development Intern @ Almanet
+
+* Developed an AI-based nutrition tracker 
+* Integrated Gemini API for intelligent recommendations
+* Implemented real-time communication using WebSockets 
+* Back-end APIs and AI workflow development
+
+## 📊 My GitHub stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=TANISHQUAVERMA&show_icons=true)
+
+## 📫 Get In Touch
+
+* Email: [vermatanishqua@gmail.com](mailto:vermatanishqua@gmail.com)
+* Mobile Number: +91 74405-57633
+* LinkedIn: (https://www.linkedin.com/in/tanishqua-verma/)
